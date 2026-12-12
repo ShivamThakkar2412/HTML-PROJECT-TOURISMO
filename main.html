@@ -1,0 +1,1003 @@
+<!Doctype html>
+<html lang="en">
+  <head>
+    <title>Tourismo</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="stylesheet"href="main.css">
+    <script src="https://kit.fontawesome.com/332a215f17.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+  </head>
+  <body>
+    <!---Navbar-->  
+    <nav class="navbar navbar-expand-lg navbar-light main-navbar
+      bg m-navbar-light" id="main-navbar">
+      <div class="container">
+          <a class="navbar-brand"href="#">Tourismo</a>
+          <button class="navbar-toggler"type="button"data-toggle="collapse"
+          data-target="#my-nav" aria-controls="p-nav"aria-expanded="false"
+          aria-label="toggle-navigation">
+        <span>Menu</span>
+        </button>
+        <div class="collapse navbar-collapse"id="my-nav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item active">
+                    <a href="main.html"class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#"class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#Popular_Places"class="nav-link">Popular Places</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#Services"class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#Historical_Places"class="nav-link">Explore Destinations</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#blog"class="nav-link">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact"class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#team" class="nav-link">Team</a> 
+                </li>
+            </ul>
+        </div>
+      </div>
+    </nav>
+    <!--End of navbar-->
+    <!---Hero-Image-->
+    <section class="hero-wrap"
+    style="background-image:url('https://wallpapercave.com/wp/wp15748877.jpg');">
+    <div class="overlay"></div>
+    <div class="container">
+        <div class="row no-gutters main-text align-items-center">
+            <div class="col-lg-7 col-md-6 d-flex align-items-end">
+                <div class="text">
+                    <h1 class="mb-4 text-capitalize">find a perfect deal<br>
+                        for your next trip
+                      </h1>
+                      <p style="font-size:18px;">
+                    Your journey starts with us, and ends with enjoyment, god memmories and peace</p>
+                    <a href="#" class="btn btn-hero py-2 px-3">View all</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <!---End of Hero-Image-->
+<!---Search section-->
+<section>
+    <div class="section-search">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12 tab-search">
+              <div class="nav nav-pills" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+              <a class="nav-link p-3 active" id="v-pills-home-tab" data-toggle="pill" href="#v-pills-home" role="tab" aria-controls="v-pills-home" aria-selected="true">Flights</a>
+              <a class="nav-link p-3" id="v-pills-profile-tab" data-toggle="pill" href="#v-pills-profile" role="tab" aria-controls="v-pills-profile" aria-selected="false"> Hotels</a>
+              <a class="nav-link p-3" id="v-pills-messages-tab" data-toggle="pill" href="#v-pills-messages" role="tab" aria-controls="v-pills-messages" aria-selected="false">Car Rents</a>
+              <a class="nav-link p-3" id="v-pills-settings-tab" data-toggle="pill" href="#v-pills-settings" role="tab" aria-controls="v-pills-settings" aria-selected="false"> Cruises</a>
+            </div>
+          </div>
+
+          <div class="tab-content py-5" id="v-pills-tabContent">
+            <div class="tab-pane fade show active" id="v-pills-home" role="tabpanel" aria-labelledby="v-pills-home-tab">
+              <div class="block-17">
+                <form class="d-block d-lg-flex">
+                  <div class="fields d-block d-lg-flex">
+
+                    <div class="textfield-search one-third"><input type="text" class="form-control" placeholder="Search Location"></div>
+
+                    <div class="check-in one-third"><input type="date" id="checkin_date" class="form-control" placeholder="Check-in date"></div>
+
+                    <div class="check-out one-third"><input type="datetime" id="checkout_date" class="form-control" placeholder="Check-out date"></div>
+                    <div class="select-wrap one-third">
+                   <select name="" id="" class="form-control">
+                        <option value="">Guest</option>
+                        <option value="">1</option>
+                        <option value="">2</option>
+                        <option value="">3+</option>
+                        
+                      </select>
+                    </div>
+                  </div>
+                  <input type="submit" class="search-submit btn btn-primary" value="Find Flights">
+                </form>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="v-pills-profile" role="tabpanel" aria-labelledby="v-pills-profile-tab">
+              <div class="block-17">
+                <form action="" method="post" class="d-block d-lg-flex">
+                  <div class="fields d-block d-lg-flex">
+                    <div class="textfield-search one-third"><input type="text" class="form-control" placeholder="Search Hotel"></div>
+
+                    <div class="check-in one-third"><input type="date" id="checkin_date" class="form-control" placeholder="Check-in date"></div>
+
+                    <div class="check-out one-third"><input type="datetime" id="checkout_date" class="form-control" placeholder="Check-out date"></div>
+                    <div class="select-wrap one-third">
+                      <div class="icon"><span class="ion-ios-arrow-down"></span></div>
+                      <select name="" id="" class="form-control">
+                        <option value="">Guest</option>
+                        <option value="">1</option>
+                        <option value="">2</option>
+                        <option value="">3+</option>
+                        
+                      </select>
+                    </div>
+                  </div>
+                  <input type="submit" class="search-submit btn btn-primary" value="Find Hotels">
+                </form>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="v-pills-messages" role="tabpanel" aria-labelledby="v-pills-messages-tab">
+              <div class="block-17">
+                <form action="" method="post" class="d-block d-lg-flex">
+                  <div class="fields d-block d-lg-flex">
+                    <div class="textfield-search one-third"><input type="text" class="form-control" placeholder="Search Location"></div>
+
+                    <div class="check-in one-third"><input type="date" id="start_date" class="form-control" placeholder="Start date"></div>
+
+                    <div class="check-out one-third"><input type="datetime" id="return_date" class="form-control" placeholder="Return date"></div>
+                    <div class="select-wrap one-third">
+                      <div class="icon"><span class="ion-ios-arrow-down"></span></div>
+                      <select name="" id="" class="form-control">
+                        <option value="">Guest</option>
+                        <option value="">1</option>
+                        <option value="">2</option>
+                        <option value="">3+</option>
+                        
+                      </select>
+                    </div>
+                  </div>
+                  <input type="submit" class="search-submit btn btn-primary" value="Find Car">
+                </form>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="v-pills-settings" role="tabpanel" aria-labelledby="v-pills-settings-tab">
+              <div class="block-17">
+                <form action="" method="post" class="d-block d-lg-flex">
+                  <div class="fields d-block d-lg-flex">
+                    <div class="textfield-search one-third one-third-1"><input type="text" class="form-control" placeholder="Search Location"></div>
+
+
+                    <div class="check-out one-third one-third-1"><input type="dat" id="start_date" class="form-control" placeholder="Check-out date"></div>
+
+                    <div class="select-wrap one-third one-third-1">
+                      <div class="icon"></div>
+                      <select name="" id="" class="form-control">
+                        <option value="">Categories</option>
+                        <option value="">Suite</option>
+                        <option value="">Super Deluxe</option>
+                        <option value="">Economy</option>
+                        
+                      </select>
+                    </div>
+                  </div>
+                  <input type="submit" class="search-submit btn btn-primary" value="Find Cruise">
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!---End of Search section-->
+<!---Welcome/about section-->
+<section class="about-section mt-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-6 text-center heading-section mb-5">
+                <h2 class="text-black mb-2">Welcome To Tourismo</h2>
+                <p>A company that builds the relation and the memories that last a lifetime.</p>
+            </div>
+        </div>
+        <div class="row img-wrap mb-5 mb-lg-0">
+            <div class="col-12">
+                <div class="row">
+                    <div class="mb-4 margin-lg-0 col-lg-6 order-lg-2">
+                        <a href="https://culture.gov.in/indian-culture-0" class="effect">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjiikt9-D0ao1CPDEX0IkmoSZD5EdLoqIGjx9PayHtEg&s=10"alt=""
+                            class="img-fluid">
+                        </a>
+                    </div>
+                    <div class="col-lg-5 mr-auto text-lg-right align-self-center order-lg-1">
+                        <h2 class="text-black">Culture</h2>
+                        <p class="mb-4">
+                            The cultue of India consits of many traditions and rituals of the people of different regions of the country.
+                        </p>
+                        <a href="https://culture.gov.in/indian-culture-0"class="btn btn-about">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!------->
+        <div class="row img-wrap mb-5 mb-lg-0">
+            <div class="col-12">
+                <div class="row">
+                    <div class="mb-4 margin-lg-0 col-lg-6">
+                        <a href="https://en.wikipedia.org/wiki/History_of_India" class="effect">
+                            <img src="https://i.postimg.cc/1XjnLZq1/about-2.jpg"alt=""
+                            class="img-fluid">
+                        </a>
+                    </div>
+                    <div class="col-lg-5 ml-auto align-self-center order-lg-1">
+                        <h2 class="text-black">History</h2>
+                        <p class="mb-4">
+                            The history of India consists of lifestories of many kings dating back to the Indus Valley civilization leading to one of the richest histories of the whole world.
+                        </p>
+                        <a href="https://en.wikipedia.org/wiki/History_of_India"class="btn btn-about">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!------->
+        <div class="row img-wrap mb-5 mb-lg-0">
+            <div class="col-12">
+                <div class="row">
+                    <div class="mb-4 margin-lg-0 col-lg-6 order-lg-2">
+                        <a href="https://www.britannica.com/place/India/Plant-and-animal-life" class="effect">
+                            <img src="https://img.magnific.com/free-photo/white-bengal-tiger-wilderness_23-2151528283.jpg?semt=ais_hybrid&w=740&q=80"alt=""
+                            class="img-fluid">
+                        </a>
+                    </div>
+                    <div class="col-lg-5 mr-auto text-lg-right align-self-center order-lg-1">
+                        <h2 class="text-black">Nature</h2>
+                        <p class="mb-4">
+                            India is a country that has very different climates across the latitude and longitudes, leading to huge differences on the flora and fauna of the regions.
+                        </p>
+                        <a href="https://www.britannica.com/place/India/Plant-and-animal-life"class="btn btn-about">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!------->
+    </div>
+</section>
+<!------------->
+<!---Popular Places-->
+<section id="Popular_Places">
+      <!-- Popular Places -->
+      <div class="popular section-bg img-effect mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-12">
+        <div class="section-title text-center">                      
+          <h1 class="text-white">Places  </h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--/ End of Popular Places-->
+    <!-- Other Popular  -->
+    <div class="all-image">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-5 col-md-5">
+                    <div class="single-img">
+                        <div class="img-thumb">
+                            <img src="https://d19lgisewk9l6l.cloudfront.net/assetbank/Sydney_Australia_24672.jpg" alt="">
+                        </div>
+                        <div class="img-hover">
+                            <div class="title">
+                                    <h3>Australia</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-7 col-md-7">
+                    <div class="single-img">
+                        <div class="img-thumb">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3BwM_Mn89L4HHxkilaeCFoJHFyhSot4J1A1r1QrWEIg&s=10" alt="Japan">
+                        </div>
+                        
+                        <div class="img-hover">
+                            <div class="title">
+                                    <h3>Japan</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-md-6 col-lg-4">
+                    <div class="single-img radial">
+                        <div class="img-thumb">
+                            <img src="https://media1.thrillophilia.com/filestore/mvi5t88hgsxei76y7dt51jmttm54_shutterstock_310861286.jpg" alt="China">
+                        </div>
+                       <div class="img-hover">
+                        <div class="title">
+                        <h3>China</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-md-6 col-lg-4">
+                    <div class="single-img radial">
+                        <div class="img-thumb">
+                            <img src="https://media.istockphoto.com/id/491391396/photo/venice.jpg?s=612x612&w=0&k=20&c=PPRqUgndF6QDuwnDDiE4Ff_BzKg9rchHbbgeX1sPO50=" alt="Europe">
+                        </div>
+                         <div class="img-hover">
+                            <div class="title">
+                                    <h3>Europe</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-md-12 col-lg-4">
+                    <div class="single-img radial">
+                        <div class="img-thumb">
+                            <img src="https://www.burjkhalifa.ae/wp-content/uploads/2024/08/BURJ-KHALIFE-Hero-image-1-min-1.jpg" alt="Dubai">
+                        </div>
+                     <div class="img-hover">
+                            <div class="title">
+                                    <h3>Dubai</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+              </div>
+    </div>
+  
+    </section>
+<!--end of Popular Places-->
+<!---services Section-->
+<section id="Services" class="services section-bg">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4">
+                <div class="section-title">
+                    <h2>Services We Provide</h2>
+                    <p>
+                        The major components of an amazing and memorable trip
+                    </p>
+                </div>
+            </div>
+            <!----->
+            <div class="col-lg-8">
+                <div class="row">
+                    <div class="col-md-6 d-flex align-items-stretch">
+                        <div class="icon-circle purple" img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkFiiY1v5V9leojxylQo6ZS6P2GXFE14-7uJ8VH0aD1A&s=10" alt="Food">
+                            <div class="icon">
+                                <i class="fas fa-drumstick-bite"></i>
+                            </div>
+                            <h4 class="text-white">Good Food</h4>
+                            <p>A good journey always has a major component of great food.</p>
+                        </div>
+                    </div>
+                    <!---->
+                    <div class="col-md-6 d-flex align-items-stretch mt-4 mt-lg-0">
+                        <div class="icon-circle pink" >
+                            <div class="icon">
+                                <i class="fas fa-umbrella-beach"></i>
+                            </div>
+                            <h4 class="text-white">Beach Resort</h4>
+                            <p>A relaxing way to reduce your stress and enjoy a sunny day.</p>
+                        </div>
+                    </div>
+                    <!---->
+                    <div class="col-md-6 d-flex align-items-stretch mt-4">
+                        <div class="icon-circle yellow"img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1dxyiCVCtanZ4ncGfqx54tAtus9F4uGlfaCGsEP4UNQ&s=10" alt="Mountain-Climbing">
+                            <div class="icon">
+                                <i class="fas fa-hiking"></i>
+                            </div>
+                            <h4 class="text-white">Mountain-climbing</h4>
+                            <p>The experience of viewing the world from a different view and a rewarding feeling</p>
+                        </div>
+                    </div>
+                    <!---->
+                    <div class="col-md-6 d-flex align-items-stretch mt-4">
+                        <div class="icon-circle blue" img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi_FtmwIVMqNxK25Px5Du-PJ0EBE3Diz4JhCRsC_-NhQ&s=10" alt="Hot Ait Balloon">
+                            <div class="icon">
+                                <i class="fas fa-mountain"></i>
+                            </div>
+                            <h4 class="text-white">Hot Air Ballon</h4>
+                            <p>The chance to view the world from a new point of view.
+
+                            </p>
+                        </div>
+                    </div>
+                    <!---->
+    
+    
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!---End of Services Section-->
+<!---Package Section-->
+<section id="Packages" class="package section-padding mt-3">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-xl-5">
+                <div class="section-title text-center">
+                    <h2 class="py-3">Packages We Offer</h2>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-6 col-xl-6">
+                <div class="package-1">
+                    <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTPnXJ6iTIZf3v5ANpreLOZ2Tr9gAzWmx04iDwvV_rjWiP9-zX"class="img-fluid"alt="">
+                    <div class="package-text">
+                        <p>Famous for its boot-shaped peninsula extending into the Mediterranean Sea, Italy is the birthplace of the Roman Empire and the Renaissance, holding more UNESCO World Heritage Sites than any other country in the world.</p>
+                        <a href="https://en.wikipedia.org/wiki/Italy"class="btn-package p-2">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <!----->
+            <div class="col-md-6 col-xl-6">
+                <div class="package-1">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaimLcOgNBzUnGLA7nmYzPNHrRhw8w_oTI4cKyhjriaQ&s=10"class="img-fluid"alt="">
+                    <div class="package-text">
+                        <p>The great history of the raigadgh holds the greatest tribute to the soldiers who gave up their lives to save the pride of their kingdom</p>
+                        <a href="https://en.wikipedia.org/wiki/Raigad_Fort"class="btn-package p-2">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!---End of Package Section-->
+<!--- Historical Places Section-->
+<section id="Historical_Places" class="mt-2">
+    <div class="historical-places">
+        <div class="container">
+            <div class="row-justify-content-center">
+                <div class="col-lg-6">
+                    <div class="section-title text-center mb-70">
+                        <h3 class="text-uppercase text-center">Explore destinations</h3>
+                        <p class="text-center">The greatest reason to travel is to gain experience and also to learn more about the history of the world as well as as that of your own country</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="single-dest">
+                        <div class="thumb">
+                            <img src="https://www.mercurytravels.co.in/preferred-holidays/vietnam-holiday-packages/images/hanoi-halong-bay-da-nang-hoi-an-saigon/hanoi-halong-bay-da-nang-hoi-an-saigon-banner.jpg"class="img-fluid"alt="">
+                            <a href="https://en.wikipedia.org/wiki/Vietnam"class="price">Rs.5,00,000</a>
+                        </div>
+                        <div class="dest-info">
+                            <a href="https://en.wikipedia.org/wiki/Vietnam">
+                                <h3>Vietnam</h3>
+                            </a>
+                            <p>A sovereign countryin mainland SouthEast Asia, along with 5-star hotels</p>
+                            <div class="rating d-flex justify-content-between">
+                          <span class="d-flex justify-content-center align-items-center">
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <a href="https://en.wikipedia.org/wiki/Vietnam">(10 Review)</a>
+                          </span>
+                          <div class="days">
+                              <i class="fas fa-clock-o">
+                                  <a href="file:///C:/Users/shiva/Videos/Documents/Desktop/Shivam_Projects/vietnam.html">10 Days</a>
+                              </i>
+                          </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!------>
+                <div class="col-lg-4 col-md-6">
+                    <div class="single-dest">
+                        <div class="thumb">
+                            <img src="https://cdn.britannica.com/39/155939-159-C83534D3/Pyramids-Giza-Cairo-Egypt.jpg"class="img-fluid"alt="">
+                            <a href="https://en.wikipedia.org/wiki/Egypt"class="price">Rs.3,00,000</a>
+                        </div>
+                        <div class="dest-info">
+                            <a href="https://en.wikipedia.org/wiki/Egypt">
+                                <h3>Egypt</h3>
+                            </a>
+                            <p>House of the great pyramids, along with 5-star hotels</p>
+                            <div class="rating d-flex justify-content-between">
+                          <span class="d-flex justify-content-center align-items-center">
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <a href="https://en.wikipedia.org/wiki/Egypt">(10 Review)</a>
+                          </span>
+                          <div class="days">
+                              <i class="fas fa-clock-o">
+                                  <a href="file:///C:/Users/shiva/Videos/Documents/Desktop/Shivam_Projects/egypt.html">10 Days</a>
+                              </i>
+                          </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!------>
+                <div class="col-lg-4 col-md-6">
+                    <div class="single-dest">
+                        <div class="thumb">
+                            <img src="https://www.bruisedpassports.com/wp-content/uploads/2021/12/Bruised-PAssports-Meghalaya-Trip-Itinerary-Featured-13.jpg"class="img-fluid"alt="">
+                            <a href="file:///C:/Users/shiva/Videos/Documents/Desktop/Shivam_Projects/meghalaya.html"class="price">Rs.50,000</a>
+                        </div>
+                        <div class="dest-info">
+                            <a href="https://en.wikipedia.org/wiki/Meghalaya">
+                                <h3>Meghalaya</h3>
+                            </a>
+                            <p>The breath taking mountains and lakes of India reside where our hearts belong.</p>
+                            <div class="rating d-flex justify-content-between">
+                          <span class="d-flex justify-content-center align-items-center">
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <a href="https://en.wikipedia.org/wiki/Meghalaya">(10 Review)</a>
+                          </span>
+                          <div class="days">
+                              <i class="fas fa-clock-o">
+                                  <a href="file:///C:/Users/shiva/Videos/Documents/Desktop/Shivam_Projects/meghalaya.html">8 Days</a>
+                              </i>
+                          </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!------>
+                <div class="col-lg-4 col-md-6">
+                    <div class="single-dest">
+                        <div class="thumb">
+                            <img src="https://images.unsplash.com/photo-1615836245337-f5b9b2303f10?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"class="img-fluid"alt="">
+                            <a href="https://en.wikipedia.org/wiki/Udaipur"class="price">Rs.45,000</a>
+                        </div>
+                        <div class="dest-info">
+                            <a href="https://en.wikipedia.org/wiki/Udaipur">
+                                <h3>Udaipur</h3>
+                            </a>
+                            <p>The trip onto the City Of Lakes, along with 5-star hotels</p>
+                            <div class="rating d-flex justify-content-between">
+                          <span class="d-flex justify-content-center align-items-center">
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <a href="https://en.wikipedia.org/wiki/Udaipur">(10 Review)</a>
+                          </span>
+                          <div class="days">
+                              <i class="fas fa-clock-o">
+                                  <a href="file:///C:/Users/shiva/Videos/Documents/Desktop/Shivam_Projects/udaipur.html">8 Days</a>
+                              </i>
+                          </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!------>
+                <div class="col-lg-4 col-md-6">
+                    <div class="single-dest">
+                        <div class="thumb">
+                            <img src="https://images.unsplash.com/photo-1773575133321-92249861395c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"class="img-fluid"alt="">
+                            <a href="https://en.wikipedia.org/wiki/Ladakh"class="price">Rs.50,000</a>
+                        </div>
+                        <div class="dest-info">
+                            <a href="https://en.wikipedia.org/wiki/Ladakh">
+                                <h3>Ladakh</h3>
+                            </a>
+                            <p>The little Tibet of India, Land of High Passes, along with 5-star hotels</p>
+                            <div class="rating d-flex justify-content-between">
+                          <span class="d-flex justify-content-center align-items-center">
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <a href="https://en.wikipedia.org/wiki/Ladakh">(10 Review)</a>
+                          </span>
+                          <div class="days">
+                              <i class="fas fa-clock-o">
+                                  <a href="file:///C:/Users/shiva/Videos/Documents/Desktop/Shivam_Projects/ladakh.html">8 Days</a>
+                              </i>
+                          </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!------>
+                <div class="col-lg-4 col-md-6">
+                    <div class="single-dest">
+                        <div class="thumb">
+                            <img src="https://plus.unsplash.com/premium_photo-1661885523029-fc960a2bb4f3?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"class="img-fluid"alt="">
+                            <a href="https://en.wikipedia.org/wiki/Agra"class="price">Rs.30,000</a>
+                        </div>
+                        <div class="dest-info">
+                            <a href="https://en.wikipedia.org/wiki/Agra">
+                                <h3>Agra</h3>
+                            </a>
+                            <p>2days-3nights journey</p>
+                            <div class="rating d-flex justify-content-between">
+                          <span class="d-flex justify-content-center align-items-center">
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <a href="https://en.wikipedia.org/wiki/Agra">(10 Review)</a>
+                          </span>
+                          <div class="days">
+                              <i class="fas fa-clock-o">
+                                  <a href="file:///C:/Users/shiva/Videos/Documents/Desktop/Shivam_Projects/agra.html">8 Days</a>
+                              </i>
+                          </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!------>
+                
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="btn-hist text-center ">
+                      <div><a href="recommendationForm.html" class="btn btn-hist">Tell us about more places you would like to Visit</a></div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+<!---End of Historical Places Section-->
+<!---Customers Section-->
+<section class="testimonial-section mt-5">
+    <div class="container">
+        <div class="row">
+            <div class="section-title">
+                <h2>Happy Customers</h2>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="testimonial-item">
+                    <div class="test-date">
+                       25/11/2026
+                    </div>
+                    <h4>
+                    </h4>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>A great and enjoyable journey along with the very friendly staff of the verified hotels</p>
+                    <div class="customer">
+                        <div class="customer-photo">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8K4EJKTmSa4utHbg2RcREk3oqH_zUW9gztGfF3_lG4w&s=10"alt="User image not found">
+                        </div>
+                        <div class="test-text">
+                            <h6>Kedar Dhuri<span>Nashik</span></h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!----->
+            <div class="col-lg-6">
+                <div class="testimonial-item">
+                    <div class="test-date">
+                        09/08/2026
+                    </div>
+                    <h4>
+
+                    </h4>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>A fabulous experience on the trip with the very friendly staff of the company</p>
+                    <div class="customer">
+                        <div class="customer-photo">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8K4EJKTmSa4utHbg2RcREk3oqH_zUW9gztGfF3_lG4w&s=10"alt="User image not found">
+                        </div>
+                        <div class="test-text">
+                            <h6>Param Pujara <span>Agra</span></h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!----->
+        </div>
+    </div>
+</section>
+<!---End of Customers Section-->
+<!--- Blog Section-->
+<section id="blog" class="blog-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="section-title">
+                    <h2 class="text-center pb-2">
+                        Recent Blog
+                    </h2>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-4 col-md-6">
+                <div class="single-blog">
+                    <img src="https://plus.unsplash.com/premium_photo-1697730411634-5313371ad8fe?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="img-fluid" alt="">
+                    <div class="blog-detail">
+                        <div class="blog-date">
+                            August 09,2026
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Goa"class="tag">#GOA</a>
+                    </div>
+                    <h4><a href="https://en.wikipedia.org/wiki/Goa">A beachside paradise on the shore of the Arabian Sea.</a></h4>
+                </div>
+            </div>
+            <!----->
+            <div class="col-lg-4 col-md-6">
+                <div class="single-blog">
+                    <img src="https://plus.unsplash.com/premium_photo-1661885523029-fc960a2bb4f3?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="img-fluid" alt="">
+                    <div class="blog-detail">
+                        <div class="blog-date">
+                            August 09,2026
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Agra"class="tag">#Agra</a>
+                    </div>
+                    <h4><a href="https://en.wikipedia.org/wiki/Agra">Known for its symmetry, central dome, minarets, gemstone inlays, and Mughal gardens, this UNESCO World Heritage Site blends Indian, Persian, and Islamic architecture.</a></h4>
+                </div>
+            </div>
+            <!----->
+            <div class="col-lg-4 col-md-6">
+                <div class="single-blog">
+                    <img src="https://plus.unsplash.com/premium_photo-1697730411634-5313371ad8fe?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="img-fluid" alt="">
+                    <div class="blog-detail">
+                        <div class="blog-date">
+                            August 09,2026
+                        </div>
+                        <a href="https://en.wikipedia.org/wiki/Jaipur"class="tag">#jaipur</a>
+                    </div>
+                    <h4><a href="https://en.wikipedia.org/wiki/Jaipur">The pink Paradise of the country</a></h4>
+                </div>
+            </div>
+            <!----->
+        </div>
+    </div>
+</section>
+<!---End of Blog Section-->
+<!---Contact Section-->
+<section id="contact" class="contact mt-3">
+<div class="container">
+    <div class="section-title">
+        <h2 class="text-center">
+            Contact Us
+        </h2>
+        <p class="text-center">
+            Our staff is always at your service
+        </p>
+    </div>
+    <div class="row">
+        <div class="col-lg-6">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="icon-box">
+                        <i class="fas fa-share"></i>
+                        <h3>Social Profiles</h3>
+                        <div class="social-links">
+                            <a href="#team"class="whatsapp">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2883Af-xNiXNkKxzU1KgzeRGz1aI2G1Snnu7faUwDyQ&s=10" alt="LinkedIn" width="50px" height="50px">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#team"class="facebook">
+                                <img sRc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3icECWzbOBYS_HJeXvCfU6lnWoufMPkogE9kOPKSAjA&s=10" alt="Facebook" width="50px" height="50px">
+                                <i class="fab fa-facebook" ></i>
+                            </a>
+                            <a href="#team"class="instagram">
+                                <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx5cf30mUZqe6dPru7q0S6h4Smow-5tjHfhNRug39LMw&s=10" alt="Instagram" width="50px" height="50px">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/qr/AQAL93XwZsDB1YlvJGloK6lwfIvo7qTx7B0vO1CPqcL5Z1MXm8lGcT17wRR8r6kre685wJ2mYfquelJQUyn4iFdYz1O7e9ni6JE?trkCode=inapp"class="LinkedIn">
+                                <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHi0hEer869E0Ha-Y_RngJm72Yj8HkS5jUDLC93CP_Vw&s=10" alt="LinkedIn" width="50px" height="50px">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="icon-box mt-4">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email Us</h3>
+                        <a href="https://mail.google.com/mail/u/0/#inbox?compose=GTvVlcSHwCnjTPkTNmjhpTclhSmGctlMrDWZqXxPQhxTDPvTWdbWbfMXTNBgJhlxbQltkQXFQKGSD">shivam.thakkar26@sakec.ac.in</a><br> <a href="https://mail.google.com/mail/u/0/#inbox?compose=GTvVlcSHwCnjTPkTNmjhpTclhSmGctlMrDWZqXxPQhxTDPvTWdbWbfMXTNBgJhlxbQltkQXFQKGSD">harshit.patel26@sakec.ac.in</a>
+                    </div>
+
+                </div>
+                <div class="col-md-6">
+                    <div class="icon-box mt-4">
+                        <i class="fas fa-phone"></i>
+                        <h3>24/7 support</h3>
+                        <p>+91 9870109067<br>+91 9869999227</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <form>
+                <div class="form-row">
+                    <div class="col-md-6 form-group">
+                        <input type="text"name="name"class="form-control"
+                        id="name"placeholder="your name">
+                    </div>
+                    <div class="col-md-6 form-group">
+                        <input type="email"name="email"class="form-control"
+                        id="email"placeholder="your email">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <input type="text" class="form-control"name="subject"
+                    id="subject"placeholder="subject">
+                </div>
+                <div class="form-group">
+                    <textarea class="form-control"name="message"row="6"
+                    placeholder="Message"></textarea>
+                </div>
+                <div><a href="#" class="btn btn-about">Send Message</a></div>
+
+            </form>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+</section> 
+<!---End of Contact Section-->
+<!------>
+<section class="instagram mt-5">
+    <div class="container-fluid">
+        <div class="row no-gutters justify-content-center pb-5">
+            <div class="col-md-7 text-center heading-section">
+                <h2><span></span></h2>
+            </div>
+        </div>
+        <div class="row no-gutters">
+            <div class="col-sm-12 col-md">
+                <img src="https://i.postimg.cc/wBCWYSDJ/fa-6.jpg"class="img-fluid">
+                <div class="icon d-flex justify-content-center">
+                    <span class="icon-instagram align-self-center"></span>
+                </div>
+            </div>
+            <!----->
+            <div class="col-sm-12 col-md">
+                <img src="https://i.postimg.cc/W3ZHD2sX/fa-4.jpg"class="img-fluid">
+                <div class="icon d-flex justify-content-center">
+                    <span class="icon-instagram align-self-center"></span>
+                </div>
+            </div>
+            <!----->
+            <div class="col-sm-12 col-md">
+                <img src="https://i.postimg.cc/bNr1Lmtj/fa-3.jpg"class="img-fluid">
+                <div class="icon d-flex justify-content-center">
+                    <span class="icon-instagram align-self-center"></span>
+                </div>
+            </div>
+            <!----->
+            <div class="col-sm-12 col-md">
+                <img src="https://i.postimg.cc/nz1qS52n/fa-5.jpg"class="img-fluid">
+                <div class="icon d-flex justify-content-center">
+                    <span class="icon-instagram align-self-center"></span>
+                </div>
+            </div>
+            <!----->
+            <div class="col-sm-12 col-md">
+                <img src="https://i.postimg.cc/wBCWYSDJ/fa-6.jpg"class="img-fluid">
+                <div class="icon d-flex justify-content-center">
+                    <span class="icon-instagram align-self-center"></span>
+                </div>
+            </div>
+            <!----->
+        </div>
+
+    </div>
+</section>
+<!---->
+<!--- Team Section-->
+<section id="team" class="team section-bg mt-5">
+    <div class="container">
+        <div class="section-title">
+            <h2 class="text-center">Team</h2>
+            <p class="text-center">Every Big thing is always done by a team, so an honourable mention to our team</p>
+        </div>
+        <div class="row">
+            <div class="col-lg-3 col-md-6 d-flex align-items-stretch">
+                <div class="member">
+                    <div class="member-img">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWKLUwXP-IKv2EBZcU_x5CXTJoo5_JaKqFHlZEcpN9WA&s=10" class="img-fluid"alt="Shivam Thakkar">
+                        <div class="social">
+                            <a href=""><i class="fab fa-facebook"></i></a>
+                            <a href=""><i class="fab fa-twitter"></i></a>
+                            <a href=""><i class="fab fa-instagram"></i></a>
+                            <i class="fab fa-linkedin"></i></a>
+                        </div>
+
+                    </div>
+                    <div class="member-info">
+                        <a href="https://www.linkedin.com/qr/AQAL93XwZsDB1YlvJGloK6lwfIvo7qTx7B0vO1CPqcL5Z1MXm8lGcT17wRR8r6kre685wJ2mYfquelJQUyn4iFdYz1O7e9ni6JE?trkCode=inapp">Shivam Thakkar</a>
+                        <span>Lead Developer and Lead Designer</span>
+                    </div>
+                </div>
+            </div>
+            <!---->
+            <div class="col-lg-3 col-md-6 d-flex align-items-stretch">
+                <div class="member">
+                    <div class="member-img">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWKLUwXP-IKv2EBZcU_x5CXTJoo5_JaKqFHlZEcpN9WA&s=10"class="img-fluid"alt="">
+   <div class="social">
+        <a href=""><i class="fab fa-facebook"></i></a>
+             <a href=""><i class="fab fa-twitter"></i></a>
+           <a href=""><i class="fab fa-instagram"></i></a>
+              <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWKLUwXP-IKv2EBZcU_x5CXTJoo5_JaKqFHlZEcpN9WA&s=10"><i class="fab fa-linkedin"></i></a>
+        </div>
+
+     </div>
+                    <div class="member-info">
+                        <a href="https://www.linkedin.com/qr/AQDu6VNh7EEAI4xH1kywA8_O4_zT75qMX75dOIOI"> Harshit Patel</a>
+                        <span>Lead Researcher</span>
+                    </div>
+                </div>
+            </div>
+            <!---->
+   
+
+
+        </div>
+    </div>
+</section>
+<!---End of Team Section-->
+<footer id="footer">
+    <div class="footer-newsletter">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <h4>Join Our News Letter</h4>
+                    <p>We allign with<br>SDG 8: Decent Work and Economic Growth — Promoting local tour operators, homestays, and artisans creates local jobs and keeps tourism revenue within host communities.<br>SDG 10: Reduced Inequalities — Offering accessible travel filters (wheelchair access, sensory-friendly stays) and inclusive destination guides makes travel equitable for everyone.</p>
+                    <form>
+                        <input type="email"name="email">
+                        <input type="submit"value="Subscribe">
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+  <div class="container py-4">
+      <div class="copyright">
+          &copy;Copyright<strong><span>Tourismo</span></strong>
+          .All Rights Reserved
+      </div>
+      <div class="credits">
+          Designed by<a href="https://www.linkedin.com/qr/AQAL93XwZsDB1YlvJGloK6lwfIvo7qTx7B0vO1CPqcL5Z1MXm8lGcT17wRR8r6kre685wJ2mYfquelJQUyn4iFdYz1O7e9ni6JE?trkCode=inapp">Shivam Thakkar</a> And <a href="https://www.linkedin.com/qr/AQDu6VNh7EEAI4xH1kywA8_O4_zT75qMX75dOIOIdSUfG8mnnlREXFntUu4PNKBtrwRAbveemnQ0mL1P4SWQN7IX3Wrz5pz34UE?trkCode=inapp">Harshit Patel</a>
+      </div>
+  </div>
+</footer>
+ <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+  </body>
+</html>
+

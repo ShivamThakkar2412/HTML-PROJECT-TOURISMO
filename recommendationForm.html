@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tourismo - Plan Your Trip</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f4f8fa;
+      color: #222;
+    }
+
+    /* Top Navigation Bar matching main.html */
+    nav {
+      background-color: #2094d1;
+      padding: 15px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 600;
+      color: #0b2e4e;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #0b2e4e;
+      font-size: 15px;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: #ffffff;
+    }
+
+    /* Teal Header Banner matching your search bar section */
+    .page-header {
+      background-color: #108ea8;
+      color: #ffffff;
+      text-align: center;
+      padding: 50px 20px 80px;
+    }
+
+    .page-header h1 {
+      font-size: 32px;
+      letter-spacing: 0.5px;
+      margin-bottom: 10px;
+    }
+
+    .page-header p {
+      font-size: 16px;
+      color: #e0f4f8;
+    }
+
+    /* Form Container */
+    .form-wrapper {
+      max-width: 750px;
+      margin: -50px auto 60px;
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 6px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+      border-top: 5px solid #0b0c4b;
+    }
+
+    .form-title {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .form-title h2 {
+      font-size: 24px;
+      color: #111;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .form-title p {
+      color: #666;
+      font-size: 14px;
+      margin-top: 6px;
+    }
+
+    .section-heading {
+      grid-column: span 2;
+      font-size: 16px;
+      font-weight: 600;
+      color: #108ea8;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 6px;
+      margin-top: 10px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-group.full-width {
+      grid-column: span 2;
+    }
+
+    label {
+      font-size: 14px;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 8px;
+    }
+
+    input, select, textarea {
+      padding: 12px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      font-size: 15px;
+      color: #333;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: #108ea8;
+      box-shadow: 0 0 0 3px rgba(16, 142, 168, 0.15);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    /* Button Styling matching "Read More" & "Find Flights" */
+    .button-group {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 30px;
+      gap: 15px;
+    }
+
+    .btn-back {
+      background-color: #1a8cff;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 4px;
+      font-size: 15px;
+      font-weight: 500;
+      transition: background 0.2s ease;
+    }
+
+    .btn-back:hover {
+      background-color: #0073e6;
+    }
+
+    .btn-submit {
+      background-color: #0b0c4b;
+      color: #ffffff;
+      border: none;
+      padding: 13px 32px;
+      border-radius: 4px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .btn-submit:hover {
+      background-color: #17197a;
+    }
+
+    /* Confirmation Message Box */
+    #confirmationBox {
+      display: none;
+      margin-top: 25px;
+      padding: 18px;
+      background-color: #e6f7fa;
+      border-left: 4px solid #108ea8;
+      color: #0b3c49;
+      border-radius: 4px;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 600px) {
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+      .form-group.full-width,
+      .section-heading {
+        grid-column: span 1;
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="main.html" class="logo">Tourismo</a>
+    <ul class="nav-links">
+      <li><a href="main.html">Home</a></li>
+      <li><a href="main.html#about">About</a></li>
+      <li><a href="main.html#Popular_Places">Popular Places</a></li>
+      <li><a href="main.html#Services">Services</a></li>
+      <li><a href="main.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Teal Header Section -->
+  <section class="page-header">
+    <h1>Customize Your Dream Trip</h1>
+    <p>Tell us where you want to go and how long you want to stay—we will handle the rest.</p>
+  </section>
+
+  <!-- Main Form Card -->
+  <div class="form-wrapper">
+    <div class="form-title">
+      <h2>Trip Preferences Form</h2>
+      <p>Fill out your contact and trip details below so our travel experts can build your itinerary.</p>
+    </div>
+
+    <form id="tripForm">
+      <div class="form-grid">
+        
+        <div class="section-heading">Your Contact Information</div>
+
+        <!-- 1. Email ID -->
+        <div class="form-group">
+          <label for="email">Email ID *</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+
+        <!-- 2. Contact Number -->
+        <div class="form-group">
+          <label for="phone">Contact Number *</label>
+          <input type="tel" name="mobile" pattern="[0-9]{10}" minlength="10" maxlength="10" title="Please enter only 10 digits" required>
+
+        </div>
+
+        <!-- 3. Full Name -->
+        <div class="form-group full-width">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>+
+        </div>
+
+        <div class="section-heading">Trip Details</div>
+
+        <!-- Places to Visit -->
+        <div class="form-group full-width">
+          <label for="destinations">Places You Would Like to Visit *</label>
+          <input type="text" id="destinations" name="destinations" placeholder="e.g., Manali, Jaipur, Goa, Kerala..." required>
+        </div>
+
+        <!-- Number of Days -->
+        <div class="form-group">
+          <label for="tripDays">Number of Days Fit for the Trip *</label>
+          <input type="number" id="tripDays" name="tripDays" min="1" max="60" placeholder="e.g., 5" required>
+        </div>
+
+        <!-- Number of Guests -->
+        <div class="form-group">
+          <label for="guests">Number of Travelers</label>
+          <select id="guests" name="guests">
+            <option value="1">1 Person (Solo)</option>
+            <option value="2" selected>2 People (Couple)</option>
+            <option value="3-5">3 - 5 People (Family/Group)</option>
+            <option value="6+">6+ People (Large Group)</option>
+          </select>
+        </div>
+
+        <!-- Preferred Start Date -->
+        <div class="form-group">
+          <label for="startDate">Preferred Travel Date</label>
+          <input type="date" id="startDate" name="startDate">
+        </div>
+
+        <!-- Travel Style -->
+        <div class="form-group">
+          <label for="travelType">Preferred Experience</label>
+          <select id="travelType" name="travelType">
+            <option value="Culture & Heritage">Culture & Heritage</option>
+            <option value="Mountains & Adventure">Mountains & Adventure</option>
+            <option value="Relaxation & Beaches">Relaxation & Beaches</option>
+            <option value="Historical_Places Places">Explore DestinationS</option>
+          </select>
+        </div>
+
+        <!-- Additional Notes -->
+        <div class="form-group full-width">
+          <label for="notes">Additional Preferences or Special Requests</label>
+          <textarea id="notes" name="notes" placeholder="Let us know about hotel preferences, budget, or specific landmarks..."></textarea>
+        </div>
+
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="button-group">
+        <a href="main.html" class="btn-back">&larr; Back to Home</a>
+        <button type="submit" class="btn-submit">Submit Trip Request</button>
+      </div>
+    </form>
+
+    <!-- Instant Submission Feedback -->
+    <div id="confirmationBox"></div>
+  </div>
+
+  <script>
+    document.getElementById('tripForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      
+      const name = document.getElementById('fullName').value;
+      const email = document.getElementById('email').value;
+      const phone = document.getElementById('phone').value;
+      const places = document.getElementById('destinations').value;
+      const days = document.getElementById('tripDays').value;
+      
+      const confirmation = document.getElementById('confirmationBox');
+      confirmation.style.display = 'block';
+      confirmation.innerHTML = `<strong>Thank you, ${name}!</strong><br>
+      We have received your request for a <strong>${days}-day</strong> trip to <strong>${places}</strong>.<br>
+      Our Tourismo team will contact you shortly via <strong>${phone}</strong> or <strong>${email}</strong>.`;
+      
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>
+  
