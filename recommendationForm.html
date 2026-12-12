@@ -259,15 +259,14 @@
 
         <!-- 2. Contact Number -->
         <div class="form-group">
-          <label for="phone">Contact Number *</label>
-          <input type="tel" name="mobile" pattern="[0-9]{10}" minlength="10" maxlength="10" title="Please enter only 10 digits" required>
-
+          <label for="phone">Contact Number</label>
+          <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" minlength="10" maxlength="10" title="Please enter only 10 digits" required>
         </div>
 
         <!-- 3. Full Name -->
         <div class="form-group full-width">
           <label for="fullName">Full Name *</label>
-          <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>+
+          <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
         </div>
 
         <div class="section-heading">Trip Details</div>
@@ -278,11 +277,11 @@
           <input type="text" id="destinations" name="destinations" placeholder="e.g., Manali, Jaipur, Goa, Kerala..." required>
         </div>
 
-        <!-- Number of Days -->
-        <div class="form-group">
-          <label for="tripDays">Number of Days Fit for the Trip *</label>
-          <input type="number" id="tripDays" name="tripDays" min="1" max="60" placeholder="e.g., 5" required>
-        </div>
+       <!-- Number of Days -->
+<div class="form-group">
+    <label for="tripDays">Number of Days Fit for the Trip *</label>
+    <input type="number" id="tripDays" name="tripDays" min="1" max="60" placeholder="e.g., 5" required>
+</div>
 
         <!-- Number of Guests -->
         <div class="form-group">
@@ -340,7 +339,6 @@
       const phone = document.getElementById('phone').value;
       const places = document.getElementById('destinations').value;
       const days = document.getElementById('tripDays').value;
-      
       const confirmation = document.getElementById('confirmationBox');
       confirmation.style.display = 'block';
       confirmation.innerHTML = `<strong>Thank you, ${name}!</strong><br>
@@ -348,6 +346,7 @@
       Our Tourismo team will contact you shortly via <strong>${phone}</strong> or <strong>${email}</strong>.`;
       
       this.reset();
+      
     });
   </script>
 
